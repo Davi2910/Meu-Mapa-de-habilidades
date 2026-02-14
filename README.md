@@ -49,8 +49,6 @@ Projeto final do curso de **IA da DIO - Inteligência Artificial na Prática**
   - TikTok  
   - LinkedIn  
   - YouTube  
-- 🗂️ Montar portfólio no GitHub com projetos e exemplos práticos *(já possui)*  
+- 🗂️ Montar portfólio no GitHub com projetos e exemplos práticos 
 - 🤝 Fazer parcerias locais com pequenos negócios que precisam de suporte tecnológico  
-- 🎓 Dar aulas ou mentorias online ou presenciais sobre TI e ferramentas digitais  
-
 ---
